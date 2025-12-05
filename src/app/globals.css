@@ -1,0 +1,91 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+/* ROOT COLORS */
+:root {
+  --mc-red: #DA291C;
+  --mc-yellow: #FFC72C;
+  --mc-white: #FFFFFF;
+  --text-dark: #1A1A1A;
+  --bg-light: #FFF9F2;
+}
+
+/* Body Background */
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+
+/* NAVBAR OVERRIDES */
+.MuiAppBar-root {
+  background-color: var(--mc-red) !important;
+}
+
+.MuiButton-root {
+  text-transform: none;
+}
+
+/* Navbar text */
+.MuiTypography-root {
+  font-weight: 600;
+}
+
+/* Cart badge styling */
+.MuiBadge-badge {
+  background-color: var(--mc-yellow) !important;
+  color: black !important;
+  font-weight: bold;
+}
+
+/* Links */
+a {
+  color: var(--mc-yellow);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--mc-white);
+}
+
+/* Buttons */
+.MuiButton-contained {
+  background-color: var(--mc-yellow) !important;
+  color: black !important;
+  font-weight: bold;
+}
+
+.MuiButton-contained:hover {
+  background-color: #ffdd4d !important;
+}
+
+/* Cards (menu items) */
+.MuiCard-root {
+  border: 2px solid var(--mc-red);
+  border-radius: 14px;
+  background-color: var(--mc-white);
+}
+
+/* Card titles */
+.MuiCardContent-root .MuiTypography-h5 {
+  color: var(--mc-red);
+  font-weight: bold;
+}
+
+/* Input fields */
+.MuiTextField-root .MuiOutlinedInput-root fieldset {
+  border-color: var(--mc-red);
+}
+
+.MuiTextField-root .MuiOutlinedInput-root:hover fieldset {
+  border-color: var(--mc-yellow);
+}
+
+/* Form labels */
+.MuiInputLabel-root {
+  color: var(--mc-red) !important;
+}
